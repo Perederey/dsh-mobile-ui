@@ -6,6 +6,8 @@ outline: deep
 
 # Your First Plugin: Building a Mobile UI Plugin
 
+**Reference implementation**: [github.com/Perederey/dsh-mobile-ui](https://github.com/Perederey/dsh-mobile-ui)
+
 This tutorial walks you through creating your first **Cordis plugin** for DeepSeek Harness (DSH). You'll build a `dsh-mobile-ui` plugin that makes the DSH Web GUI responsive on mobile devices — adding viewport detection, touch-friendly CSS, and a bottom navigation bar.
 
 By the end, you'll understand:
@@ -339,10 +341,10 @@ Otherwise, create `lib/client.js` directly in the `window.__ModuleLoader__.load(
 
 ```bash
 # Add the plugin to your profile's dependencies
-dsh plugin add ./path/to/dsh-mobile-ui
+dsh plugin --profile web add git+https://github.com/Perederey/dsh-mobile-ui.git
 
 # Restart DSH
-dsh start
+dsh web
 ```
 
 When DSH starts, the host-side `apply()` is called and logs a message. In the browser, the client bundle loads, registers the viewport service, injects CSS, and — if you resize the window below 768 px — the bottom nav bar appears.
@@ -377,7 +379,7 @@ Here are ideas to extend your mobile-ui plugin:
 Share your plugin:
 
 ```bash
-dsh plugin add @your-scope/dsh-mobile-ui
+dsh plugin --profile web add git+https://github.com/your-scope/dsh-mobile-ui.git
 ```
 
 ## Key Cordis API Reference

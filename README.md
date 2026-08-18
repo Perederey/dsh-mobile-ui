@@ -1,6 +1,8 @@
-# @deepseek-ai/dsh-mobile-ui
+# dsh-mobile-ui
 
 A responsive mobile-UI plugin for [DeepSeek Harness](https://deepseek-harness.github.io/deepseek-harness/).
+
+**GitHub**: [github.com/Perederey/dsh-mobile-ui](https://github.com/Perederey/dsh-mobile-ui)
 
 Makes the DSH Web GUI touch-friendly on phones and tablets by:
 
@@ -12,8 +14,8 @@ Makes the DSH Web GUI touch-friendly on phones and tablets by:
 ## Installation
 
 ```bash
-dsh plugin add @deepseek-ai/dsh-mobile-ui
-dsh start
+dsh plugin --profile web add git+https://github.com/Perederey/dsh-mobile-ui.git
+dsh web
 ```
 
 ## Usage

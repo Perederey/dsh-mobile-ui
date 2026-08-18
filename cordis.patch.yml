@@ -1,0 +1,15 @@
+# dsh-mobile-ui bundle patch
+#
+# Inserts the mobile-ui plugin into the loader entry tree as a client-side
+# plugin row. The `dsh.client.inject` field in package.json declares the
+# client dependencies; the DSH modules scanner composes the browser bundle
+# from this row.
+#
+# Applied after the web-app bundle's insert block; the profile's own
+# cordis.patch.yml and any --patch overlays still come after this.
+
+- insert:
+    # Mobile-UI responsive layout plugin: viewport service, touch-friendly
+    # CSS, and a bottom navigation bar for compact viewports.
+    - id: dsh-mobile-ui
+      name: dsh-mobile-ui
